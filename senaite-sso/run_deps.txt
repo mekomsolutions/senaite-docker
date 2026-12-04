@@ -6,6 +6,7 @@ libjpeg62
 libopenjp2-7
 libpango-1.0-0
 libpangocairo-1.0-0
+libpq5
 libtiff5
 libxml2
 libxslt1.1
