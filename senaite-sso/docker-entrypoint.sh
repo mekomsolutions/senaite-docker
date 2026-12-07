@@ -14,9 +14,8 @@ find /home/senaite -not -user senaite -exec chown senaite:senaite {} \+
 gosu senaite python /docker-initialize.py
 
 # env vars substitution for any JSON file in /data/ multi-level directory
-for f in /data/**/*.json; do
-    [ -f "$f" ] || continue
-    envsubst < "$f" | sponge "$f"
+for f in /data/**/*.json; do \
+    envsubst < "$f" | sponge "$f"; \
 done
 
 # Opt-in: skip re-running buildout when custom.cfg is unchanged since the last
